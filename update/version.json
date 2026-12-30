@@ -1,10 +1,10 @@
 {
-  "versionName": "1.0.15",
-  "versionCode": 16,
+  "versionName": "1.0.16",
+  "versionCode": 1,
   "minSdk": 21,
-  "sizeBytes": 301200,
+  "sizeBytes": 301199,
   "publishedAt": "2026-12-30",
-  "notes": "界面重做：青绿配色 + 苹果液态玻璃质感，结果页九种得分与雷达统一青绿，舌象页与说明页同步换新",
+  "notes": "界面重做（青绿 + 苹果液态玻璃）：登录、档案、舌象、答题、结果页统一换新；九种体质得分与雷达统一青绿配色，体质详情标题改黑体，说明页更新卡压平并重排按钮",
   "apkUrl": "https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk",
   "apkMirrors": [
     "https://gh-proxy.com/https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk"
