@@ -1,10 +1,10 @@
 {
-  "versionName": "1.0.8",
-  "versionCode": 9,
+  "versionName": "1.0.9",
+  "versionCode": 10,
   "minSdk": 21,
   "sizeBytes": 140265678,
   "publishedAt": "2026-12-30",
-  "notes": "1.0.8：版本更新接入 GitHub 官方源，联网检查/下载/安装；舌象照片本机像素预判",
+  "notes": "1.0.9：启动不再等典籍库解包，首屏秒开；版本更新接入 GitHub 官方源",
   "apkUrl": "https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk",
   "apkMirrors": [
     "https://gh-proxy.com/https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk"
