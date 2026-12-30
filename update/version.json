@@ -1,10 +1,10 @@
 {
-  "versionName": "1.0.11",
-  "versionCode": 12,
+  "versionName": "1.0.12",
+  "versionCode": 13,
   "minSdk": 21,
   "sizeBytes": 140269775,
   "publishedAt": "2026-12-30",
-  "notes": "版本更新卡片精简（去掉了自定义地址输入）；启动不再等典籍库解包；发现新版本自动弹窗",
+  "notes": "说明页精简：删掉「计算方法」「数据存放」两节",
   "apkUrl": "https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk",
   "apkMirrors": [
     "https://gh-proxy.com/https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk"
