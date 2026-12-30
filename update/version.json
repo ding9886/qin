@@ -1,10 +1,10 @@
 {
-  "versionName": "1.0.13",
-  "versionCode": 14,
+  "versionName": "1.0.14",
+  "versionCode": 15,
   "minSdk": 21,
-  "sizeBytes": 297101,
+  "sizeBytes": 301197,
   "publishedAt": "2026-12-30",
-  "notes": "去掉离线典籍：不再有「典籍」页与 157MB 书库，安装包 0.28MB，更新几秒完成",
+  "notes": "修好提示更新：启动、切回前台、打开说明页都会自动查新版本，查到就弹窗；下载更新包时底部常驻进度条，显示百分比与已下载/总量",
   "apkUrl": "https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk",
   "apkMirrors": [
     "https://gh-proxy.com/https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk"
