@@ -1,10 +1,10 @@
 {
-  "versionName": "1.0.17",
-  "versionCode": 18,
+  "versionName": "1.0.18",
+  "versionCode": 19,
   "minSdk": 21,
-  "sizeBytes": 301199,
-  "publishedAt": "2026-12-30",
-  "notes": "更新检查提速：改用 GitHub 接口读版本清单，发版后手机上很快就能弹出更新提示；下载带进度",
+  "sizeBytes": 301197,
+  "publishedAt": "2026-12-31",
+  "notes": "修掉顶部状态栏的旧米色（改成与页面一致的青绿）；滚动更顺：手机端背景渐变改到固定图层合成、卡片投影收小，不再每帧整屏重绘",
   "apkUrl": "https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk",
   "apkMirrors": [
     "https://gh-proxy.com/https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk"
