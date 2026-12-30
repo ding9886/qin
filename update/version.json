@@ -1,10 +1,10 @@
 {
-  "versionName": "1.0.14",
-  "versionCode": 15,
+  "versionName": "1.0.15",
+  "versionCode": 16,
   "minSdk": 21,
-  "sizeBytes": 301197,
+  "sizeBytes": 301200,
   "publishedAt": "2026-12-30",
-  "notes": "修好提示更新：启动、切回前台、打开说明页都会自动查新版本，查到就弹窗；下载更新包时底部常驻进度条，显示百分比与已下载/总量",
+  "notes": "界面重做：青绿配色 + 苹果液态玻璃质感，结果页九种得分与雷达统一青绿，舌象页与说明页同步换新",
   "apkUrl": "https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk",
   "apkMirrors": [
     "https://gh-proxy.com/https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk"
