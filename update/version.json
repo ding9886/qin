@@ -1,10 +1,10 @@
 {
-  "versionName": "1.0.35",
-  "versionCode": 37,
+  "versionName": "1.0.36",
+  "versionCode": 38,
   "minSdk": 21,
   "sizeBytes": 293075,
   "publishedAt": "2026-12-31",
-  "notes": "性别与年龄改成答题目：点体质先出现「资料」卡——您的性别（男/女大按钮）+ 您的出生年份（自绘青绿玻璃年份面板，默认 1990，1930-2018 年可选），选完点「开始答题」直接进 60 题；年龄由年份自动算（2026−出生年），结果页与报告显示年龄；资料题只在第一次或未填时出现",
+  "notes": "底部标签改名：体质 → 体质检测、舌象 → 舌象检测（与说明并列，四个字排版不挤）",
   "apkUrl": "https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk",
   "apkMirrors": [
     "https://gh-proxy.com/https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk"
