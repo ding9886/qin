@@ -1,10 +1,10 @@
 {
-  "versionName": "1.0.36",
-  "versionCode": 38,
+  "versionName": "1.0.37",
+  "versionCode": 39,
   "minSdk": 21,
   "sizeBytes": 293075,
   "publishedAt": "2026-12-31",
-  "notes": "底部标签改名：体质 → 体质检测、舌象 → 舌象检测（与说明并列，四个字排版不挤）",
+  "notes": "年龄改为问答里的资料题，选完年份直接进第1题",
   "apkUrl": "https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk",
   "apkMirrors": [
     "https://gh-proxy.com/https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk"
