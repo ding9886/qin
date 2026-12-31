@@ -1,10 +1,10 @@
 {
-  "versionName": "1.0.27",
-  "versionCode": 29,
+  "versionName": "1.0.28",
+  "versionCode": 30,
   "minSdk": 21,
   "sizeBytes": 288911,
   "publishedAt": "2026-12-31",
-  "notes": "内置 Key 换成新账号那把；火山方舟尚未开通任何模型，开通后即自动生效",
+  "notes": "AI 正式跑通：改用已开通的 Doubao-Seed-2.2-turbo（支持图片输入），真实舌头照片识别成功（淡红·薄白·津液润，置信85%）；内置免费额度通道，额度耗尽自动暂停不扣费",
   "apkUrl": "https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk",
   "apkMirrors": [
     "https://gh-proxy.com/https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk"
