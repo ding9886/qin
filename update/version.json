@@ -1,10 +1,10 @@
 {
-  "versionName": "1.0.18",
-  "versionCode": 19,
+  "versionName": "1.0.19",
+  "versionCode": 20,
   "minSdk": 21,
-  "sizeBytes": 301197,
+  "sizeBytes": 276624,
   "publishedAt": "2026-12-31",
-  "notes": "修掉顶部状态栏的旧米色（改成与页面一致的青绿）；滚动更顺：手机端背景渐变改到固定图层合成、卡片投影收小，不再每帧整屏重绘",
+  "notes": "换新图标（青绿渐变+白色亲字，圆角方形与圆形两版），应用名改为「亲逊堂」",
   "apkUrl": "https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk",
   "apkMirrors": [
     "https://gh-proxy.com/https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk"
