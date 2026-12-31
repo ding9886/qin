@@ -1,10 +1,10 @@
 {
-  "versionName": "1.0.20",
-  "versionCode": 21,
+  "versionName": "1.0.21",
+  "versionCode": 23,
   "minSdk": 21,
-  "sizeBytes": 280717,
+  "sizeBytes": 284815,
   "publishedAt": "2026-12-31",
-  "notes": "桌面图标改成「亲逊堂」三字竖排（青绿渐变 + 白色字，含圆形版）",
+  "notes": "舌象页新增「AI 舌象识别」：填火山方舟 API Key 后，舌面/舌底照片交给豆包视觉模型识别，自动勾选舌色、舌苔、舌体与舌下络脉；没填 Key 或调用失败时自动回退本机像素预判。默认外传关闭，说明页免责声明已同步",
   "apkUrl": "https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk",
   "apkMirrors": [
     "https://gh-proxy.com/https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk"
