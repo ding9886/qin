@@ -1,10 +1,10 @@
 {
-  "versionName": "1.0.29",
-  "versionCode": 31,
+  "versionName": "1.0.30",
+  "versionCode": 32,
   "minSdk": 21,
   "sizeBytes": 288911,
   "publishedAt": "2026-12-31",
-  "notes": "取景框虚线由椭圆改成舌头轮廓（上部宽圆、下部收成舌尖），中间加一条淡淡的舌中线；提示语改为「把舌头伸进虚线舌头轮廓里，舌尖对着下方尖角」",
+  "notes": "AI 识别提速：关闭模型思考（thinking disabled），照片压到 640px/0.72 减小上传体积，温度降为 0，超时放宽到 45 秒并改成「可重拍再试」提示，消除「网络慢在排队」等待",
   "apkUrl": "https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk",
   "apkMirrors": [
     "https://gh-proxy.com/https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk"
