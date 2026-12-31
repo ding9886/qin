@@ -1,10 +1,10 @@
 {
-  "versionName": "1.0.33",
-  "versionCode": 35,
+  "versionName": "1.0.34",
+  "versionCode": 36,
   "minSdk": 21,
   "sizeBytes": 288978,
   "publishedAt": "2026-12-31",
-  "notes": "安卓版去掉建档流程：底部「档案」标签改名「体质」，点进去直接开始 60 题问答（首次自动建「本人」档案，无需填姓名年龄）；答题中切到舌象再切回自动续答；顶部加男/女两枚小胶囊（只影响第 37 题问法）；隐藏重复的「测试」标签与「退出测试」",
+  "notes": "补回年龄：体质问答顶部在男/女旁加一个年龄小输入框（自动存到档案，1~120 岁），填写时不会被 1~5 数字快捷键误选选项；结果页与 A4 报告单显示年龄",
   "apkUrl": "https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk",
   "apkMirrors": [
     "https://gh-proxy.com/https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk"
