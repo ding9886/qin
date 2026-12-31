@@ -1,10 +1,10 @@
 {
-  "versionName": "1.0.39",
-  "versionCode": 41,
+  "versionName": "1.0.40",
+  "versionCode": 42,
   "minSdk": 21,
-  "sizeBytes": 293076,
+  "sizeBytes": 293077,
   "publishedAt": "2026-12-31",
-  "notes": "题号统一为共62题：性别、出生年份算第1、2题",
+  "notes": "设置页版本卡去掉更新源与构建号",
   "apkUrl": "https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk",
   "apkMirrors": [
     "https://gh-proxy.com/https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk"
