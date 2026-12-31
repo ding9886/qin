@@ -1,10 +1,10 @@
 {
-  "versionName": "1.0.23",
-  "versionCode": 25,
+  "versionName": "1.0.24",
+  "versionCode": 26,
   "minSdk": 21,
   "sizeBytes": 284813,
   "publishedAt": "2026-12-31",
-  "notes": "AI 报错翻成中文可执行提示：模型未开通(ModelNotOpen)直接提示去「开通管理→视觉模型」开通或改用 ep- 接入点；Key 失效、模型名不存在、限流也各有提示",
+  "notes": "AI 改后台运行：Key 与模型内置进 App，前端不再显示「AI 舌象识别」设置卡；拍照自动走 AI，报错自动回退本机预判。需要换 Key/模型时长按「舌象辨识」标题 3 秒临时调出设置卡",
   "apkUrl": "https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk",
   "apkMirrors": [
     "https://gh-proxy.com/https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk"
