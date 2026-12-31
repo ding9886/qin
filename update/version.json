@@ -1,10 +1,10 @@
 {
-  "versionName": "1.0.30",
-  "versionCode": 32,
+  "versionName": "1.0.31",
+  "versionCode": 33,
   "minSdk": 21,
-  "sizeBytes": 288911,
+  "sizeBytes": 288912,
   "publishedAt": "2026-12-31",
-  "notes": "AI 识别提速：关闭模型思考（thinking disabled），照片压到 640px/0.72 减小上传体积，温度降为 0，超时放宽到 45 秒并改成「可重拍再试」提示，消除「网络慢在排队」等待",
+  "notes": "AI 结论行去掉服务商与模型名，统一显示「AI · 舌面」「AI · 舌底」；识别失败提示、隐私说明也改为不暴露后台通道信息",
   "apkUrl": "https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk",
   "apkMirrors": [
     "https://gh-proxy.com/https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk"
