@@ -1,10 +1,10 @@
 {
-  "versionName": "1.0.32",
-  "versionCode": 34,
+  "versionName": "1.0.33",
+  "versionCode": 35,
   "minSdk": 21,
-  "sizeBytes": 288909,
+  "sizeBytes": 288978,
   "publishedAt": "2026-12-31",
-  "notes": "AI 结果行标题由「AI · 舌面」改为「照片智能识别」；识别中、拒识、失败提示同步改为「照片智能识别」措辞",
+  "notes": "安卓版去掉建档流程：底部「档案」标签改名「体质」，点进去直接开始 60 题问答（首次自动建「本人」档案，无需填姓名年龄）；答题中切到舌象再切回自动续答；顶部加男/女两枚小胶囊（只影响第 37 题问法）；隐藏重复的「测试」标签与「退出测试」",
   "apkUrl": "https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk",
   "apkMirrors": [
     "https://gh-proxy.com/https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk"
