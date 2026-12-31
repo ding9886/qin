@@ -1,10 +1,10 @@
 {
-  "versionName": "1.0.43",
-  "versionCode": 45,
+  "versionName": "1.0.44",
+  "versionCode": 46,
   "minSdk": 21,
   "sizeBytes": 293074,
   "publishedAt": "2026-12-31",
-  "notes": "结果页去掉历史记录与返回档案两个按钮",
+  "notes": "版本卡去掉选择安装包安装与安装未知应用授权两个按钮",
   "apkUrl": "https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk",
   "apkMirrors": [
     "https://gh-proxy.com/https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk"
