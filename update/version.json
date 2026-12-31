@@ -1,10 +1,10 @@
 {
-  "versionName": "1.0.31",
-  "versionCode": 33,
+  "versionName": "1.0.32",
+  "versionCode": 34,
   "minSdk": 21,
-  "sizeBytes": 288912,
+  "sizeBytes": 288909,
   "publishedAt": "2026-12-31",
-  "notes": "AI 结论行去掉服务商与模型名，统一显示「AI · 舌面」「AI · 舌底」；识别失败提示、隐私说明也改为不暴露后台通道信息",
+  "notes": "AI 结果行标题由「AI · 舌面」改为「照片智能识别」；识别中、拒识、失败提示同步改为「照片智能识别」措辞",
   "apkUrl": "https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk",
   "apkMirrors": [
     "https://gh-proxy.com/https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk"
