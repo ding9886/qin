@@ -1,10 +1,10 @@
 {
-  "versionName": "1.0.42",
-  "versionCode": 44,
+  "versionName": "1.0.43",
+  "versionCode": 45,
   "minSdk": 21,
-  "sizeBytes": 293076,
+  "sizeBytes": 293074,
   "publishedAt": "2026-12-31",
-  "notes": "修复：舌象检测切回体质检测时页面空白",
+  "notes": "结果页去掉历史记录与返回档案两个按钮",
   "apkUrl": "https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk",
   "apkMirrors": [
     "https://gh-proxy.com/https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk"
