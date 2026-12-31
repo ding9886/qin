@@ -1,10 +1,10 @@
 {
-  "versionName": "1.0.26",
-  "versionCode": 28,
+  "versionName": "1.0.27",
+  "versionCode": 29,
   "minSdk": 21,
-  "sizeBytes": 288910,
+  "sizeBytes": 288911,
   "publishedAt": "2026-12-31",
-  "notes": "AI 增加免费兜底通道：火山方舟不可用（未开通/额度用尽/报错）时自动切到智谱 GLM-4V-Flash（免费视觉模型）；同样后台运行，前端不显示设置",
+  "notes": "内置 Key 换成新账号那把；火山方舟尚未开通任何模型，开通后即自动生效",
   "apkUrl": "https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk",
   "apkMirrors": [
     "https://gh-proxy.com/https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk"
