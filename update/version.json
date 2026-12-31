@@ -1,10 +1,10 @@
 {
-  "versionName": "1.0.21",
-  "versionCode": 23,
+  "versionName": "1.0.22",
+  "versionCode": 24,
   "minSdk": 21,
   "sizeBytes": 284815,
   "publishedAt": "2026-12-31",
-  "notes": "舌象页新增「AI 舌象识别」：填火山方舟 API Key 后，舌面/舌底照片交给豆包视觉模型识别，自动勾选舌色、舌苔、舌体与舌下络脉；没填 Key 或调用失败时自动回退本机像素预判。默认外传关闭，说明页免责声明已同步",
+  "notes": "AI 舌象识别完善：调用失败时在「照片自动预判」卡里直接显示原因（如 HTTP 401 Key 格式不对、45 秒超时），不再是沉默回退；无 Key 或失败仍自动用本机像素预判",
   "apkUrl": "https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk",
   "apkMirrors": [
     "https://gh-proxy.com/https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk"
