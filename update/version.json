@@ -1,10 +1,10 @@
 {
-  "versionName": "1.0.44",
-  "versionCode": 46,
+  "versionName": "1.0.45",
+  "versionCode": 47,
   "minSdk": 21,
-  "sizeBytes": 293074,
+  "sizeBytes": 284818,
   "publishedAt": "2026-12-31",
-  "notes": "版本卡去掉选择安装包安装与安装未知应用授权两个按钮",
+  "notes": "启动更快、更省内存；答题与检测流程更稳定",
   "apkUrl": "https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk",
   "apkMirrors": [
     "https://gh-proxy.com/https://github.com/ding9886/qin/releases/latest/download/qinxuntang-tizhi.apk"
